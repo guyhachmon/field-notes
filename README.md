@@ -8,6 +8,6 @@ Practical companions to [Guy Hachmon’s essays](https://guyhachmon.com/). Each 
 
 An AI reviewer predicts that the principal architect would approve a migration. What belongs in the decision log?
 
-[Try the pre-review worksheet](essays/dont-clone-your-coworkers/AI-Pre-Review.md) · [See the worked example and handoff test](essays/dont-clone-your-coworkers/)
+[Try the Agentic review team](https://guyhachmon.com/tools/agentic-review-team/) · [See the worked example and handoff test](essays/dont-clone-your-coworkers/)
 
 [About Guy](https://guyhachmon.com/about/) · [Send feedback](https://guyhachmon.com/contact/)
